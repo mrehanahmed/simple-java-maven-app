@@ -21,7 +21,7 @@ pipeline {
                 sh './jenkins/scripts/deliver.sh'
             }
         }
-        stage('Complete') {
+        stage('Complete sets in NewPipeline Multi Branch') {
             steps {
                 echo 'Job Complete!'
             }
